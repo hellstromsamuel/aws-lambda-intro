@@ -1,0 +1,25 @@
+{
+  "name": "aws-lambda-intro",
+  "version": "1.0.0",
+  "description": "- Perform CRUD operations in DynamoDB with serverless Lambda functions - AWS Tutorial: https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-dynamo-db.html",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hellstromsamuel/aws-lambda-intro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hellstromsamuel/aws-lambda-intro/issues"
+  },
+  "homepage": "https://github.com/hellstromsamuel/aws-lambda-intro#readme",
+  "dependencies": {
+    "client-dynamodb": "github:aws-sdk/client-dynamodb",
+    "lib-dynamodb": "github:aws-sdk/lib-dynamodb"
+  }
+}
